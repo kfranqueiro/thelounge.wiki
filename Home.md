@@ -42,7 +42,7 @@ Clone https://github.com/thelounge/thelounge-deb and make the following changes 
 
 1. Make sure the `dev` branch of this fork is pushed, including revving `package.json`'s `version`
 1. Under `thelounge`:
-   1. Run `yarn build` from the `dev` branch of this fork
+   1. Run `NODE_ENV=production yarn build` from the `dev` branch of this fork
    1. Run `npm pack` and note the resulting filename for the next step
 1. Under `thelounge-deb`:
    1. Update `debian/control` so that its `Version` matches what's in `thelounge/package.json` from step 1
